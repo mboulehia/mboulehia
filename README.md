@@ -1,73 +1,59 @@
-<div align="center">
+<img src="assets/banner.webp" width="100%" alt="Marwane Boulehia. I build software for hospitals.">
 
-# Hi, I'm Boulehia Marwane 👋
+Final-year digital health engineering student at **ESM6ISS (UM6SS), Casablanca**, with three hospital internships in Berkane and Rabat.
 
-### Software Developer · Desktop Applications · Healthcare Tools
+**I'm looking for a five-month final-year internship (PFE), starting in February 2027**, in hospital information systems, e-health or health data. Write to me at [marwaneboulehia@gmail.com](mailto:marwaneboulehia@gmail.com).
 
-**Building practical software that helps people organize real-world work.**
+## Projects
 
-[![GitHub](https://img.shields.io/badge/GitHub-gkung20-181717?style=for-the-badge&logo=github)](https://github.com/gkung20)
-[![Project](https://img.shields.io/badge/Featured%20Project-EDDERRAK-2563EB?style=for-the-badge)](https://github.com/gkung20/edderak)
+### [EDDERRAK](https://github.com/gkung20/edderak): delegation letters for a hospital
 
-</div>
+I designed, built and deployed this desktop app alone during a four-week internship at the Edderrak provincial hospital in Berkane, where the department uses it today. It tracks deadlines, emails reminders and works in French and Arabic. The database stays on the computer.
 
----
+`Python` `Tkinter` `SQLite` `PowerShell`
 
-## About me
+<a href="https://github.com/gkung20/edderak"><img src="assets/edderrak.webp" width="100%" alt="EDDERRAK main window: a form for new letters and a list colored by deadline."></a>
 
-I'm **Boulehia Marwane**, a developer interested in building reliable, user-friendly applications for practical needs.
+### [Mouvement](https://github.com/gkung20/shoulder-rehab-app/tree/fusion): shoulder rehabilitation with a webcam
 
-My current work focuses on a local desktop application for managing delegation letters, follow-up statuses, deadlines, reminders, and email notifications in a French/Arabic environment.
+The app measures the arm angle, counts repetitions, spots compensation such as a leaning trunk or raised shoulder, and coaches the patient by voice. The physiotherapist sets the exercise plan. It is an educational prototype, not a medical device. Built with [Zakaria Ouakil](https://github.com/zouakil).
 
-- 🛠️ Building desktop software with Python
-- 🗃️ Working with local SQLite data and backups
-- 🌍 Interested in bilingual French/Arabic user experiences
-- 📚 Continuously improving my software engineering skills
+`Python` `MediaPipe` `OpenCV` `Streamlit` `pytest`
 
-## Technical toolkit
+<a href="https://github.com/gkung20/shoulder-rehab-app/tree/fusion"><img src="assets/mouvement.webp" width="100%" alt="Mouvement exercise screen: a body silhouette shows the target zone for the arm, next to a repetition counter and a robot guide."></a>
 
-| Area | Technologies |
+### [SIH UM6SS](https://github.com/gkung20/SIH-V3): hospital information system
+
+A solo academic project covering patient records, appointments, laboratory, pharmacy, imaging, admissions and billing. Each role has its own dashboard and access rights. The API serves patient data as FHIR R4 resources and receives HL7 events.
+
+`Node.js` `Express` `MySQL` `JWT` `FHIR` `HL7`
+
+<a href="https://github.com/gkung20/SIH-V3"><img src="assets/sih.webp" width="100%" alt="SIH UM6SS administrator dashboard with patients, appointments, stock and beds."></a>
+
+### Voice triage: emergency intake in three languages
+
+Patients describe their symptoms by voice or in writing, in Arabic, French or English. The app suggests an urgency level, and a clinician has to review it. This prototype has not been clinically validated. The repository is private, and I can give a demo on request.
+
+`Python` `Whisper` `Gemini` `Ollama` `Streamlit` `SQLite`
+
+<img src="assets/triage.webp" width="100%" alt="Voice triage patient form in Arabic, step 1 of 3.">
+
+### [CryptoPulse](https://github.com/zouakil/cryptopulse-bigdata): how economic news moves crypto prices
+
+A big data platform that measures how Bitcoin, Ethereum and Solana react to US economic releases and world news. University project with [Zakaria Ouakil](https://github.com/zouakil), who hosts the repository.
+
+`Kafka` `Spark` `HDFS` `MongoDB` `FastAPI` `Docker`
+
+<a href="https://github.com/zouakil/cryptopulse-bigdata"><img src="assets/cryptopulse.webp" width="100%" alt="CryptoPulse market page with live Bitcoin, Ethereum and Solana prices."></a>
+
+## Skills
+
+| | |
 | --- | --- |
-| **Language** | Python |
-| **Desktop UI** | Tkinter, ttk |
-| **Data** | SQLite, CSV export, local backups |
-| **Communication** | Gmail SMTP and application passwords |
-| **Automation** | Windows PowerShell, Scheduled Tasks |
-| **Tools** | Git, GitHub, PyInstaller |
+| **Digital health** | Hospital information systems, DxCare, HL7, FHIR, DICOM, IHE, Moroccan data law 09-08 |
+| **Development** | Python, JavaScript, Node.js, Java, HTML, CSS |
+| **Data and AI** | SQL, Spark, Kafka, MediaPipe, OpenCV |
+| **Tools** | Git, Docker, pytest, PowerShell |
+| **Languages** | Arabic (native), French (fluent), English (intermediate) |
 
-## Featured project
-
-### 🏥 [EDDERRAK — Delegation Management](https://github.com/gkung20/edderak)
-
-A local desktop application for recording, searching, tracking, and reminding users about delegation letters.
-
-**Python · Tkinter · SQLite · Gmail SMTP · PowerShell**
-
-Highlights include:
-
-- French and Arabic interface support
-- Deadline calculation and status tracking
-- Reminder emails and Windows startup automation
-- CSV export and database backup
-- Local-first storage for privacy and reliability
-
-## Other projects
-
-### 🏥 [SIH-V3 — Hospital Information System](https://github.com/gkung20/SIH-V3)
-
-Full-stack healthcare information system with role-based dashboards and modules for patients, appointments, medical records, pharmacy, laboratory workflows, billing, hospitalization, imaging, and patient access.
-
-**Node.js · MySQL · JavaScript · JWT · AI-assisted workflows**
-
-### 🚧 [ProjectDev](https://github.com/gkung20/projectdev)
-
-An additional project space for ongoing development and experimentation.
-
-
-## Let's connect
-
-I'm interested in learning, building useful software, and collaborating on projects that solve concrete problems.
-
-📍 Morocco  
-👤 **Boulehia Marwane**
-
+<sub>Screenshots of the health apps use fictional data.</sub>
