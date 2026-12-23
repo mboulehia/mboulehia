@@ -6,29 +6,29 @@ Final-year digital health engineering student at **ESM6ISS (UM6SS), Casablanca**
 
 ## Projects
 
-### [EDDERRAK](https://github.com/gkung20/edderak): delegation letters for a hospital
+### [EDDERRAK](https://github.com/mboulehia/edderak): delegation letters for a hospital
 
 I designed, built and deployed this desktop app alone during a four-week internship at the Edderrak provincial hospital in Berkane, where the department uses it today. It tracks deadlines, emails reminders and works in French and Arabic. The database stays on the computer.
 
 `Python` `Tkinter` `SQLite` `PowerShell`
 
-<a href="https://github.com/gkung20/edderak"><img src="assets/edderrak.webp" width="100%" alt="EDDERRAK main window: a form for new letters and a list colored by deadline."></a>
+<a href="https://github.com/mboulehia/edderak"><img src="assets/edderrak.webp" width="100%" alt="EDDERRAK main window: a form for new letters and a list colored by deadline."></a>
 
-### [Mouvement](https://github.com/gkung20/shoulder-rehab-app/tree/fusion): shoulder rehabilitation with a webcam
+### [Mouvement](https://github.com/mboulehia/shoulder-rehab-app/tree/fusion): shoulder rehabilitation with a webcam
 
 The app measures the arm angle, counts repetitions, spots compensation such as a leaning trunk or raised shoulder, and coaches the patient by voice. The physiotherapist sets the exercise plan. It is an educational prototype, not a medical device. Built with [Zakaria Ouakil](https://github.com/zouakil).
 
 `Python` `MediaPipe` `OpenCV` `Streamlit` `pytest`
 
-<a href="https://github.com/gkung20/shoulder-rehab-app/tree/fusion"><img src="assets/mouvement.webp" width="100%" alt="Mouvement exercise screen: a body silhouette shows the target zone for the arm, next to a repetition counter and a robot guide."></a>
+<a href="https://github.com/mboulehia/shoulder-rehab-app/tree/fusion"><img src="assets/mouvement.webp" width="100%" alt="Mouvement exercise screen: a body silhouette shows the target zone for the arm, next to a repetition counter and a robot guide."></a>
 
-### [SIH UM6SS](https://github.com/gkung20/SIH-V3): hospital information system
+### [SIH UM6SS](https://github.com/mboulehia/SIH-V3): hospital information system
 
 A solo academic project covering patient records, appointments, laboratory, pharmacy, imaging, admissions and billing. Each role has its own dashboard and access rights. The API serves patient data as FHIR R4 resources and receives HL7 events.
 
 `Node.js` `Express` `MySQL` `JWT` `FHIR` `HL7`
 
-<a href="https://github.com/gkung20/SIH-V3"><img src="assets/sih.webp" width="100%" alt="SIH UM6SS administrator dashboard with patients, appointments, stock and beds."></a>
+<a href="https://github.com/mboulehia/SIH-V3"><img src="assets/sih.webp" width="100%" alt="SIH UM6SS administrator dashboard with patients, appointments, stock and beds."></a>
 
 ### Voice triage: emergency intake in three languages
 
